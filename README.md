@@ -1,5 +1,7 @@
 # ReproRehab 2022
 
+> **Archived Cohort (2022–2023):** This repository preserves the inaugural ReproRehab cohort syllabus, schedule, and materials. For active cohorts, visit the **[ReproRehab Portal](https://reprorehab.github.io/)**. For the deduplicated shared 2022–2024 Bootcamp modules, see the **[ReproRehab Bootcamp Archive](https://reprorehab.github.io/bootcamp-archive/)** ([GitHub repository](https://github.com/reprorehab/bootcamp-archive)).
+
 Educational Leadership Team 
 
 | Name | Email |
@@ -165,4 +167,10 @@ TAs and ELT have office hours.
 
 *[Website](https://www.reprorehab.usc.edu/)*
 
-[![YouTube](https://img.shields.io/youtube/channel/subscribers/UC1bzWxHW5rMuoJeXDD-sEsQ?label=YouTube%20Subscribers&style=social])](https://www.youtube.com/channel/UC1bzWxHW5rMuoJeXDD-sEsQ/videos)
+[![YouTube](https://img.shields.io/youtube/channel/subscribers/UC1bzWxHW5rMuoJeXDD-sEsQ?label=YouTube%20Subscribers&style=social)](https://www.youtube.com/channel/UC1bzWxHW5rMuoJeXDD-sEsQ/videos)
+
+---
+
+## License
+
+Unless otherwise noted, materials in this repository are licensed under [CC-BY-4.0](LICENSE).
