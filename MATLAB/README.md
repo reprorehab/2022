@@ -112,6 +112,11 @@ Before creating figures to visualize your data, you should carefully consider th
 *Complementary Course on Data Visualization*
 - [Data Visualization for Data Analysts (2 hrs)](https://www.linkedin.com/learning/data-visualization-for-data-analysis-and-analytics)
 
+## Pod-Specific MATLAB Materials
+
+- [`Pod4_Wright/`](Pod4_Wright/) — 2022–2023 Pod 4 MATLAB analysis scripts, helper functions, and PLS example (code-only; `.mat` datasets linked from [`zack-wright/ReproRehab_pod4_Matlab`](https://github.com/zack-wright/ReproRehab_pod4_Matlab)) by Zachary Wright
+- [`Pod5_Kettlety/`](Pod5_Kettlety/) — 2022–2023 Pod 5 segmented data script (`Segmented_Data_Key.m`, from [`skettlet/ReproRehab_Code`](https://github.com/skettlet/ReproRehab_Code)) by Sarah Kettlety
+
 
 
 
